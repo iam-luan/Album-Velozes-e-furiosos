@@ -137,7 +137,7 @@ https://album-velozes-furiosos-api.onrender.com
 
 ##  Desenvolvedor
 
-Desenvolvido por **Luan Alcantara**.
+Desenvolvido por **Luan Alcântara**.
 
 GitHub:
 
