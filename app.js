@@ -23,7 +23,7 @@ async function preencherFigurinhas() {
         console.log(figurinhas);
 
         // 3. Cria um Map de id → figurinha para lookup rápido
-        //    Ex: 1 → { id: 1, nome: "Alan Turing", imagem_url: "/imgs/01-alan-turing.jpg" }
+        //    Ex: 1 → { id: 1, nome: "Brian O'Conner", imagem_url: "/imgs/01-brian-o-conner.jpg" }
         const porId = new Map(figurinhas.map(f => [f.id, f]));
 
         // 4. Percorre todos os slots do HTML
